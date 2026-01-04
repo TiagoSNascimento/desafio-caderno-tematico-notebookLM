@@ -2,8 +2,7 @@
 O desafio propõe a criação de um caderno temático no NotebookLM-DIO
 
 ## Objetivo:
-Criar um segundo cérebro baseado nos ensinamentos de Luiz Barsi e Louise Barsi, 
-e sua metodologia de investimentos.
+Criar um segundo cérebro baseado nos ensinamentos de Luiz Barsi e Louise Barsi, e sua metodologia de investimentos.
 
 Fontes de vídeo:
 https://youtu.be/v0xYktFNmy4?si=fh9ZNGBWZB5XAf_m
