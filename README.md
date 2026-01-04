@@ -18,3 +18,7 @@ https://investidor10.com.br/noticias/nova-gestora-de-fortunas-de-louise-barsi-ad
 https://acoesgarantem.com.br/
 https://www.revistari.com.br/245/1655
 https://valor.globo.com/financas/noticia/2025/04/14/louise-barsi-lanca-gestora-de-fortunas-baseada-no-metodo-do-pai.ghtml
+
+## Caderno NotebookLM 
+link:
+https://notebooklm.google.com/notebook/50445b8a-a6d5-4a71-89fc-d582fbb9e48d
